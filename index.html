@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>HTI Wholesale Distribution — HIRA TRADING INC</title>
+    <meta
+      name="description"
+      content="Wholesale knitwear and winter apparel distribution portal and inventory management dashboard for HIRA TRADING INC."
+    />
+    <meta property="og:title" content="HTI Wholesale Distribution — HIRA TRADING INC" />
+    <meta
+      property="og:description"
+      content="Wholesale knitwear and winter apparel distribution portal and inventory management dashboard for HIRA TRADING INC."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Persistent Firebase Phone Auth Invisible reCAPTCHA Host -->
+    <div id="recaptcha-container" aria-hidden="true"></div>
+
+    <!-- Live Toast Notification Region -->
+    <div id="toast-root" class="toast-stack" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Application Shell -->
+    <div id="app-root" class="app-shell">
+      <div class="boot-screen">
+        <div class="boot-card">
+          <div class="boot-spinner" aria-hidden="true"></div>
+          <h1 class="boot-title">HIRA TRADING INC</h1>
+          <p class="boot-subtitle">Connecting to live database...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Slide-Over Wholesale Order Sheet Drawer -->
+    <div id="drawer-backdrop" class="drawer-backdrop hidden" aria-hidden="true"></div>
+    <aside
+      id="order-sheet-drawer"
+      class="order-drawer hidden"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Wholesale Order Sheet"
+    ></aside>
+
+    <!-- Accessible In-Page Modal Host -->
+    <div id="modal-root" class="modal-overlay hidden" role="dialog" aria-modal="true"></div>
+
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
